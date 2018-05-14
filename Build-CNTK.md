@@ -1,0 +1,2 @@
+You can get lib files in [here](https://github.com/Microsoft/CNTK/releases).  
+But, If you want to build, follow [docs](https://docs.microsoft.com/en-us/cognitive-toolkit/Setup-CNTK-with-script-on-Windows).
